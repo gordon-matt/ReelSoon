@@ -5,7 +5,6 @@
 		<ImplicitUsings>enable</ImplicitUsings>
 		<Nullable>enable</Nullable>
 		<RootNamespace>ReelSoon</RootNamespace>
-		<Version>1.1.1</Version>
 	</PropertyGroup>
 
 </Project>
