@@ -56,12 +56,9 @@ services:
       - /volume1/docker/reelsoon:/app/data
     networks:
       - postgres-net
-      - keycloak-net
 
 networks:
   postgres-net:
-    external: true
-  keycloak-net:
     external: true
 ```
 
