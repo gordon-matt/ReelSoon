@@ -1,5 +1,5 @@
 ﻿using Microsoft.EntityFrameworkCore.Migrations;
-using MySql.EntityFrameworkCore.Metadata;
+using Microsoft.EntityFrameworkCore.Metadata;
 
 #nullable disable
 
@@ -15,7 +15,7 @@ public partial class InitialCreate : Migration
             name: "app");
 
         migrationBuilder.AlterDatabase()
-            .Annotation("MySQL:Charset", "utf8mb4");
+            .Annotation("MySql:CharSet", "utf8mb4");
 
         migrationBuilder.CreateTable(
             name: "Roles",
@@ -29,7 +29,7 @@ public partial class InitialCreate : Migration
                 ConcurrencyStamp = table.Column<string>(type: "longtext", nullable: true)
             },
             constraints: table => table.PrimaryKey("PK_Roles", x => x.Id))
-            .Annotation("MySQL:Charset", "utf8mb4");
+            .Annotation("MySql:CharSet", "utf8mb4");
 
         migrationBuilder.CreateTable(
             name: "Users",
@@ -56,7 +56,7 @@ public partial class InitialCreate : Migration
                 AccessFailedCount = table.Column<int>(type: "int", nullable: false)
             },
             constraints: table => table.PrimaryKey("PK_Users", x => x.Id))
-            .Annotation("MySQL:Charset", "utf8mb4");
+            .Annotation("MySql:CharSet", "utf8mb4");
 
         migrationBuilder.CreateTable(
             name: "WatchItems",
@@ -64,7 +64,7 @@ public partial class InitialCreate : Migration
             columns: table => new
             {
                 Id = table.Column<int>(type: "int", nullable: false)
-                    .Annotation("MySQL:ValueGenerationStrategy", MySQLValueGenerationStrategy.IdentityColumn),
+                    .Annotation("MySql:ValueGenerationStrategy", MySqlValueGenerationStrategy.IdentityColumn),
                 Kind = table.Column<int>(type: "int", nullable: false),
                 Title = table.Column<string>(type: "varchar(300)", maxLength: 300, nullable: false),
                 Notes = table.Column<string>(type: "varchar(4000)", maxLength: 4000, nullable: true),
@@ -77,7 +77,7 @@ public partial class InitialCreate : Migration
                 ReleaseNotifiedAt = table.Column<DateTime>(type: "datetime(6)", nullable: true)
             },
             constraints: table => table.PrimaryKey("PK_WatchItems", x => x.Id))
-            .Annotation("MySQL:Charset", "utf8mb4");
+            .Annotation("MySql:CharSet", "utf8mb4");
 
         migrationBuilder.CreateTable(
             name: "RoleClaims",
@@ -85,7 +85,7 @@ public partial class InitialCreate : Migration
             columns: table => new
             {
                 Id = table.Column<int>(type: "int", nullable: false)
-                    .Annotation("MySQL:ValueGenerationStrategy", MySQLValueGenerationStrategy.IdentityColumn),
+                    .Annotation("MySql:ValueGenerationStrategy", MySqlValueGenerationStrategy.IdentityColumn),
                 RoleId = table.Column<string>(type: "varchar(255)", nullable: false),
                 ClaimType = table.Column<string>(type: "longtext", nullable: true),
                 ClaimValue = table.Column<string>(type: "longtext", nullable: true)
@@ -101,7 +101,7 @@ public partial class InitialCreate : Migration
                     principalColumn: "Id",
                     onDelete: ReferentialAction.Cascade);
             })
-            .Annotation("MySQL:Charset", "utf8mb4");
+            .Annotation("MySql:CharSet", "utf8mb4");
 
         migrationBuilder.CreateTable(
             name: "UserClaims",
@@ -109,7 +109,7 @@ public partial class InitialCreate : Migration
             columns: table => new
             {
                 Id = table.Column<int>(type: "int", nullable: false)
-                    .Annotation("MySQL:ValueGenerationStrategy", MySQLValueGenerationStrategy.IdentityColumn),
+                    .Annotation("MySql:ValueGenerationStrategy", MySqlValueGenerationStrategy.IdentityColumn),
                 UserId = table.Column<string>(type: "varchar(255)", nullable: false),
                 ClaimType = table.Column<string>(type: "longtext", nullable: true),
                 ClaimValue = table.Column<string>(type: "longtext", nullable: true)
@@ -125,7 +125,7 @@ public partial class InitialCreate : Migration
                     principalColumn: "Id",
                     onDelete: ReferentialAction.Cascade);
             })
-            .Annotation("MySQL:Charset", "utf8mb4");
+            .Annotation("MySql:CharSet", "utf8mb4");
 
         migrationBuilder.CreateTable(
             name: "UserLogins",
@@ -148,7 +148,7 @@ public partial class InitialCreate : Migration
                     principalColumn: "Id",
                     onDelete: ReferentialAction.Cascade);
             })
-            .Annotation("MySQL:Charset", "utf8mb4");
+            .Annotation("MySql:CharSet", "utf8mb4");
 
         migrationBuilder.CreateTable(
             name: "UserRoles",
@@ -176,7 +176,7 @@ public partial class InitialCreate : Migration
                     principalColumn: "Id",
                     onDelete: ReferentialAction.Cascade);
             })
-            .Annotation("MySQL:Charset", "utf8mb4");
+            .Annotation("MySql:CharSet", "utf8mb4");
 
         migrationBuilder.CreateTable(
             name: "UserTokens",
@@ -199,7 +199,7 @@ public partial class InitialCreate : Migration
                     principalColumn: "Id",
                     onDelete: ReferentialAction.Cascade);
             })
-            .Annotation("MySQL:Charset", "utf8mb4");
+            .Annotation("MySql:CharSet", "utf8mb4");
 
         migrationBuilder.CreateTable(
             name: "WatchNotifications",
@@ -207,7 +207,7 @@ public partial class InitialCreate : Migration
             columns: table => new
             {
                 Id = table.Column<int>(type: "int", nullable: false)
-                    .Annotation("MySQL:ValueGenerationStrategy", MySQLValueGenerationStrategy.IdentityColumn),
+                    .Annotation("MySql:ValueGenerationStrategy", MySqlValueGenerationStrategy.IdentityColumn),
                 OwnerUserId = table.Column<string>(type: "varchar(450)", unicode: false, maxLength: 450, nullable: false),
                 WatchItemId = table.Column<int>(type: "int", nullable: false),
                 Title = table.Column<string>(type: "varchar(300)", maxLength: 300, nullable: false),
@@ -226,7 +226,7 @@ public partial class InitialCreate : Migration
                     principalColumn: "Id",
                     onDelete: ReferentialAction.Cascade);
             })
-            .Annotation("MySQL:Charset", "utf8mb4");
+            .Annotation("MySql:CharSet", "utf8mb4");
 
         migrationBuilder.CreateIndex(
             name: "IX_RoleClaims_RoleId",

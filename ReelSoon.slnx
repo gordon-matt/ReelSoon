@@ -1,13 +1,26 @@
 <Solution>
+  <Folder Name="/Data/">
+    <Project Path="ReelSoon.Data.MySql/ReelSoon.Data.MySql.csproj" />
+    <Project Path="ReelSoon.Data.Npgsql/ReelSoon.Data.Npgsql.csproj" />
+    <Project Path="ReelSoon.Data.Sql/ReelSoon.Data.Sql.csproj" />
+    <Project Path="ReelSoon.Data.Sqlite/ReelSoon.Data.Sqlite.csproj" />
+    <Project Path="ReelSoon.Data/ReelSoon.Data.csproj" />
+  </Folder>
+  <Folder Name="/_Solution Items/">
+    <File Path=".cursorignore" />
+    <File Path=".dockerignore" />
+    <File Path=".editorconfig" />
+    <File Path=".env.example" />
+    <File Path=".gitignore" />
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+    <File Path="LICENSE.txt" />
+    <File Path="README.md" />
+  </Folder>
   <Project Path="docker-compose.dcproj" Id="a7c3e1b4-6d28-4f90-9c15-2b8e4a71d063">
     <Build />
   </Project>
   <Project Path="ReelSoon.Core/ReelSoon.Core.csproj" />
-  <Project Path="ReelSoon.Data.MySql/ReelSoon.Data.MySql.csproj" />
-  <Project Path="ReelSoon.Data.Npgsql/ReelSoon.Data.Npgsql.csproj" />
-  <Project Path="ReelSoon.Data.Sql/ReelSoon.Data.Sql.csproj" />
-  <Project Path="ReelSoon.Data.Sqlite/ReelSoon.Data.Sqlite.csproj" />
-  <Project Path="ReelSoon.Data/ReelSoon.Data.csproj" />
   <Project Path="ReelSoon.Models/ReelSoon.Models.csproj" />
   <Project Path="ReelSoon.Services/ReelSoon.Services.csproj" />
   <Project Path="ReelSoon/ReelSoon.csproj" />
